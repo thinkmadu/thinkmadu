@@ -35,16 +35,3 @@
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thinkmadu&theme=gotham" width=350  alt="stats graph"/>
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thinkmadu&theme=gotham&utcOffset=8" width=350  alt="stats graph"/>
 </div>
-
-## 📕&nbsp;Pinned Repositories
-<p align="center">
-	<a href="https://github.com/thinkmadu/2048-game">
-		<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=thinkmadu&repo=2048-game&hide_border=true&theme=dark&show_icons=true" width="360"/>
-	</a>
-	<a href="https://github.com/thinkmadu/calculadora">
-		<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=thinkmadu&repo=calculadora&hide_border=true&theme=dark&show_icons=true" width="360"/>
-	</a>
-	<a href="https://github.com/thinkmadu/portifolio_pessoal">
-		<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=thinkmadu&repo=portifolio_pessoal&hide_border=true&theme=dark&show_icons=true" width="360"/>
-	</a>
-</p>
