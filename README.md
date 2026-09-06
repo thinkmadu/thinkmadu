@@ -1,29 +1,23 @@
 <div align="center">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=soft&amp;color=0:10182F,50:202A5A,100:3C2E62&amp;height=190&amp;text=Eduarda%20Silva&amp;fontSize=42&amp;fontColor=E8ECFF&amp;desc=Applied%20AI%20%E2%80%A2%20Backend%20%E2%80%A2%20Cybersecurity&amp;descSize=16&amp;descAlignY=68"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=soft&amp;color=0:EAF4FF,50:E8E7FF,100:F3ECFF&amp;height=190&amp;text=Eduarda%20Silva&amp;fontSize=42&amp;fontColor=273469&amp;desc=Applied%20AI%20%E2%80%A2%20Backend%20%E2%80%A2%20Cybersecurity&amp;descSize=16&amp;descAlignY=68"
-  >
-  <img
-    width="100%"
-    alt="Eduarda Silva — Applied AI, Backend and Cybersecurity"
-    src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:EAF4FF,50:E8E7FF,100:F3ECFF&amp;height=190&amp;text=Eduarda%20Silva&amp;fontSize=42&amp;fontColor=273469&amp;desc=Applied%20AI%20%E2%80%A2%20Backend%20%E2%80%A2%20Cybersecurity&amp;descSize=16&amp;descAlignY=68"
-  >
-</picture>
+<img
+width="260"
+src="https://media2.giphy.com/media/HnjOLXU3VWvVQMFS2h/giphy.gif"
+alt="Two cute ducks walking together"
+/>
 
-### Hi! I'm Madu.
+## Hi! I'm Eduarda, but you can call me Madu. 
 
-I build intelligent systems with a human purpose.
+**Applied AI · Backend · Cybersecurity**
 
-<a href="SEU_LINKEDIN">
+*I build intelligent systems with a human purpose* 🦆
+
+<br>
+
+<a href="https://www.linkedin.com/in/mariasilva2004/">
   <img src="https://img.shields.io/badge/LinkedIn-667BB6?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
 </a>
-<a href="mailto:SEU_EMAIL">
+<a href="mailto:mdr.bsilva1@gmail.com">
   <img src="https://img.shields.io/badge/Email-7566A8?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email">
 </a>
 
@@ -89,11 +83,11 @@ Researching how generative AI changes defensive and offensive cybersecurity prac
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-6E40C9?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Google_Gemini-6E40C9?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini">
-<img src="https://img.shields.io/badge/Java-6E40C9?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Git-6E40C9?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Linux-6E40C9?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Python-667BB6?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Google_Gemini-667BB6?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini">
+<img src="https://img.shields.io/badge/Java-667BB6?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Git-667BB6?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Linux-667BB6?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux">
 
 </div>
 
