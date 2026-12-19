@@ -77,6 +77,27 @@ Researching how generative AI changes defensive and offensive cybersecurity prac
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Portfolio](https://thinkmadu.github.io/Portfolio/)
+
+My personal site and portfolio.
+
+<sub>[Source code](https://github.com/thinkmadu/Portfolio)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ [automacoes](https://github.com/thinkmadu/automacoes)
+
+Reusable GitHub Actions workflows for my repositories.
+
+<sub>GitHub Actions · CI</sub>
+
+</td>
+</tr>
 </table>
 
 ## Technologies
