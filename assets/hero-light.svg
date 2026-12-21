@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="240" viewBox="0 0 940 240">
+<defs><pattern id="d" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#c9d1e0"/></pattern>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#667BB6" stop-opacity="0"/><stop offset=".3" stop-color="#667BB6"/><stop offset=".7" stop-color="#7566A8"/><stop offset="1" stop-color="#7566A8" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="939" height="239" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect width="940" height="240" rx="12" fill="url(#d)"/><circle cx="40" cy="120" r="60" fill="none" stroke="#9aa8cf" stroke-opacity="0.35"/><circle cx="40" cy="120" r="100" fill="none" stroke="#9aa8cf" stroke-opacity="0.22"/><circle cx="40" cy="120" r="140" fill="none" stroke="#9aa8cf" stroke-opacity="0.12"/><circle cx="900" cy="120" r="60" fill="none" stroke="#9aa8cf" stroke-opacity="0.35"/><circle cx="900" cy="120" r="100" fill="none" stroke="#9aa8cf" stroke-opacity="0.22"/><circle cx="900" cy="120" r="140" fill="none" stroke="#9aa8cf" stroke-opacity="0.12"/>
+<text x="470" y="104" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#1f2348" >Eduarda Silva</text>
+<rect x="250" y="128" width="440" height="2" fill="url(#l)"/>
+<text x="470" y="164" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" font-weight="600" fill="#3d4677">GENERATIVE AI · BACKEND · CYBERSECURITY</text>
+<text x="470" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#3d4677">Python · RAG · Computer Vision · Human-centered AI</text>
+</svg>
