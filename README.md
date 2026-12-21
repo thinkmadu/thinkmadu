@@ -31,7 +31,7 @@ I'm a Computer Science student at **UEPB** and a researcher at **NUTES**.
 
 My work lives at the intersection of software engineering and human-centered AI. I enjoy turning complex ideas into systems that are useful, understandable, and built for real people.
 
-Currently, I'm developing AI for a palliative care communication simulator and studying the relationship between generative AI and cybersecurity.
+Currently, I'm working on AI applied to healthcare training and studying the relationship between generative AI and cybersecurity.
 
 ## What I'm building
 
@@ -39,11 +39,11 @@ Currently, I'm developing AI for a palliative care communication simulator and s
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 Palliative Care Simulator
+### 🩺 AI for Healthcare Training
 
-Real-time voice AI designed to support communication training in sensitive healthcare scenarios.
+AI applied to healthcare education in palliative care, as part of a master's research project.
 
-<sub>Python · Gemini Live · Streaming audio · AI agents</sub>
+<sub>Applied AI · Healthcare · Research</sub>
 
 </td>
 <td width="50%" valign="top">
