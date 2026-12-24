@@ -22,7 +22,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-light.svg">
-    <img width="100%" alt="Card de terminal com um patinho 3D e os dados do perfil: sistema, ferramentas, linguagens e contato" src="./assets/card-light.svg">
+    <img width="100%" alt="Card de terminal com um patinho 3D de óculos girando com uma caneca de café e os dados do perfil: sistema, ferramentas, linguagens e contato" src="./assets/card-light.svg">
   </picture>
 </p>
 

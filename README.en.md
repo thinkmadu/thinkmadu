@@ -22,7 +22,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-light.svg">
-    <img width="100%" alt="Terminal card with a 3D duckling and the profile data: system, tools, languages and contact" src="./assets/card-light.svg">
+    <img width="100%" alt="Terminal card with a spinning 3D duckling wearing glasses and holding a coffee mug, and the profile data: system, tools, languages and contact" src="./assets/card-light.svg">
   </picture>
 </p>
 
