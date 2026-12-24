@@ -1,0 +1,50 @@
+name: CI
+
+# Confere os scripts, os SVG e as imagens que o perfil mostra.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # `verificar` é check obrigatório no ruleset: não mude o nome sem mudar lá.
+  verificar:
+    name: verificar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+
+      # Só erro de sintaxe e nome que não existe; estilo não reprova.
+      - name: Python
+        run: >-
+          uvx ruff@0.17.8 check --isolated --output-format github
+          --select E9,F63,F7,F82 --extend-exclude '*.ipynb' .
+
+      - name: SVG bem formado
+        shell: python
+        run: |
+          import pathlib
+          from xml.dom import minidom
+          for p in pathlib.Path(".").rglob("*.svg"):
+              minidom.parse(str(p))
+
+      # Só arquivos do repositório: site de terceiros fora do ar não reprova.
+      - name: Links e imagens locais
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --offline --no-progress '**/*.md'
+          fail: true
